@@ -1,6 +1,6 @@
 function validarFormulario() {
     const nomeRegex = /^[a-zA-Z\s]+$/;
-    const cpfRegex =  /^\d{3}\.\d{3}\.\d{3}\-\d{2}+$/;
+    const cpfRegex =  /^\d{3}\.\d{3}\.\d{3}\-\d{2}/;
 
     const nome = document.getElementById("nome").value;
     const cpf = document.getElementById("cpf").valucpf
